@@ -2,6 +2,7 @@
   "developerName": "Haris Rafiq",
   "email": "harisshort1@gmail.com",
   "apps": [
-    { "name": "Water Sort 2026", "playUrl": "" }
+    { "name": "Water Sort 2026", "playUrl": "" },
+    { "name": "NetCheck Toolkit", "playUrl": "" }
   ]
 }
